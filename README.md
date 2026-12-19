@@ -15,10 +15,10 @@ Fight as an insect in a world of towering reeds, root tunnels and rival nests. V
 |---|---|
 | Windows | 1.2.7-beta |
 | Linux | 1.2.7-beta |
-| macOS (Apple Silicon) | 1.0.10-beta |
+| macOS (Apple Silicon) | 1.2.7-beta |
 | Garry's Mod (game mode) | 1.2.7-beta |
 
-The macOS build is older, so it may not work with the current online servers. It is not notarized by Apple, and macOS may ask you to allow it in the security settings.
+The macOS build is not notarized by Apple, and macOS may ask you to allow it in the security settings.
 
 The Garry's Mod edition brings the classes and abilities of 1.2.7-beta to a separate game mode. You need Garry's Mod to play it.
 
