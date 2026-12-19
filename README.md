@@ -1,6 +1,6 @@
 # Ant Wars
 
-A tactical insect hero shooter for Windows and Linux, made with Unreal Engine. Ant Wars is in public beta.
+A tactical insect hero shooter for Windows, Linux and macOS, made with Unreal Engine. Ant Wars is in public beta.
 
 **[Download the game](https://ant-wars.org/)** · [Class guide](https://ant-wars.org/classes.html) · [Controls](https://ant-wars.org/controls.html) · [Design brief](https://ant-wars.org/design.html) · [Discord](https://discord.gg/SfzCXXcbFH)
 
@@ -8,6 +8,16 @@ A tactical insect hero shooter for Windows and Linux, made with Unreal Engine. A
 *Nest by Nest, 1.2.6-beta*
 
 Fight as an insect in a world of towering reeds, root tunnels and rival nests. Version 1.2.7-beta has 68 classes from eight species: ants, termites, beetles, spiders, true bugs, grasshoppers, wasps and bees.
+
+## Platforms
+
+| Platform | Version |
+|---|---|
+| Windows | 1.2.7-beta |
+| Linux | 1.2.7-beta |
+| macOS (Apple Silicon) | 1.0.10-beta |
+
+The macOS build is older, so it may not work with the current online servers. It is not notarized by Apple, and macOS may ask you to allow it in the security settings.
 
 ## Roles
 
