@@ -2,7 +2,7 @@
 
 A tactical insect hero shooter for Windows, Linux and macOS, made with Unreal Engine. Ant Wars is in public beta.
 
-**[Download the game](https://ant-wars.org/)** · [Class guide](https://ant-wars.org/classes.html) · [Controls](https://ant-wars.org/controls.html) · [Design brief](https://ant-wars.org/design.html) · [Discord](https://discord.gg/SfzCXXcbFH)
+**[Download the game](https://ant-wars.org/?ref=github)** · [Class guide](https://ant-wars.org/classes.html?ref=github) · [Controls](https://ant-wars.org/controls.html?ref=github) · [Design brief](https://ant-wars.org/design.html?ref=github) · [Discord](https://discord.gg/SfzCXXcbFH)
 
 ![Nest by Nest on Root Warren](images/nest.webp)
 *Nest by Nest, 1.2.6-beta*
@@ -45,7 +45,7 @@ More modes include Ultimate, Mandible Mayhem and Team Deathmatch.
 
 ## About this repository
 
-This page introduces the game. The source code is not public. You can get the builds and their checksums from [ant-wars.org](https://ant-wars.org/), and bug reports and ideas are welcome on [Discord](https://discord.gg/SfzCXXcbFH).
+This page introduces the game. The source code is not public. You can get the builds and their checksums from [ant-wars.org](https://ant-wars.org/?ref=github), and bug reports and ideas are welcome on [Discord](https://discord.gg/SfzCXXcbFH).
 
 Ant Wars is a project by Thomas Feldmann, who leads design, production and operations. The code is written with Claude Code and Codex.
 
